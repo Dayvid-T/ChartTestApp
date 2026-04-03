@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
+
 rootProject.name = "ChartTestApp"
 include(":app")
